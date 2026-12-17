@@ -19,7 +19,6 @@ def test_roi_may_cuoi_hang():
     assert q.to_list() == ["BH-111", "BH-222", "BH-444"]
     assert q.tail.value == "BH-444"
 
-
 def test_roi_may_dau_hang():
     q = LinkedQueue()
     for ma in ["BH-111", "BH-222", "BH-333"]:
